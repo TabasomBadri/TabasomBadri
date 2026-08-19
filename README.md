@@ -1,16 +1,42 @@
-## Hi there 👋
+**Hi, I'm Tabasom**
 
-<!--
-**TabasomBadri/TabasomBadri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend Developer**
 
-Here are some ideas to get you started:
+I'm a Backend Developer focused on building reliable, scalable, and maintainable web applications and APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main stack includes Python, Django, PostgreSQL, Docker, and Git. I primarily work on backend development, database-driven applications, API development, and clean software architecture.
+
+**Tech Stack**
+
+**Backend**
+Python
+Django
+Django REST Framework
+REST APIs
+
+**Database**
+PostgreSQL
+
+**Tools**
+Docker
+Git
+
+**What I Focus On**
+
+Backend Development
+REST API Design and Development
+Database Design
+Clean and Maintainable Code
+Software Architecture
+Containerized Applications with Docker
+
+**Currently Improving**
+
+Scalable Backend Architecture
+API Design
+Database Performance
+Production-Ready Django Applications
+
+**Connect With Me**
+
+GitHub: @TabasomBadri
